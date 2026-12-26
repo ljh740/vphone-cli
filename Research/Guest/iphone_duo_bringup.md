@@ -1,0 +1,25 @@
+# iPhone Duo bring-up
+
+## Pages
+
+- [First boot](iphone_duo_bringup/first-boot.md)
+- [Fold posture and virtual hinge](iphone_duo_bringup/hinge.md)
+- [Fold guard and CoreDevice capabilities](iphone_duo_bringup/fold-guard.md)
+- [Inner panel: display identity](iphone_duo_bringup/display-identity.md)
+- [Inner panel: display modes](iphone_duo_bringup/display-modes.md)
+- [Inner panel: content policy and profiles](iphone_duo_bringup/profile-admission.md)
+- [Inner panel: single-root viewport](iphone_duo_bringup/root-viewport.md)
+- [Inner panel: logical identity](iphone_duo_bringup/logical-identity.md)
+- [Orientation trials: conversion and scene policy](iphone_duo_bringup/orientation-trials-1.md)
+- [Orientation trials: native status and touch](iphone_duo_bringup/orientation-trials-2.md)
+- [Orientation trials: pose replay and viewport](iphone_duo_bringup/orientation-trials-3.md)
+- [Orientation trials: rotation audit](iphone_duo_bringup/orientation-trials-4.md)
+- [Landscape Lock Screen (2026-10-27)](iphone_duo_bringup/landscape-lock-screen.md)
+- [Posture chain rebuilt (2026-10-28)](iphone_duo_bringup/posture-chain.md)
+- [2026-10-28 morning: fold-closed orientation regression (user-reported)](iphone_duo_bringup/fold-closed-regression.md)
+- [Two-display path (2026-10-28)](iphone_duo_bringup/dual-display.md)
+- [Two-display path (2026-10-29)](iphone_duo_bringup/dual-display-2.md)
+- [Inner display at 120 Hz and native folds (2026-10-29)](iphone_duo_bringup/inner-display-120hz.md)
+- [Inner display pages and point scale (2026-10-30)](iphone_duo_bringup/inner-display-pages.md)
+- [Type, screenshots and WebDriverAgent (2026-11)](iphone_duo_bringup/webdriveragent.md)
+- [iOS 27.2 and semantic input (2026-11)](iphone_duo_bringup/ios-27-2.md)
